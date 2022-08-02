@@ -45,3 +45,34 @@ d. Multiple notes of the same colour on the same snap cannot differ in cut direc
 
    - ii. The post-swing of last note in a slider/window should lead into the next note if it exists
 
+# 4. Walls
+
+a. Walls must not be placed in such a way that force the player to move to the outer lanes or to take damage [Example](https://docs.google.com/document/d/1lU8bmj-FcsJ1jwfSSHf9rJ-1MYiOdtP2KvWSH8yu0P0/edit#heading=h.h0ubge2252si)
+b. Dodge walls must not force the players head to move more than 3 times per second
+
+c. Walls must have a positive width
+
+d. Walls must have a positive duration
+
+# 5. Bombs
+
+a. Cannot be placed in the swing path of another note. [Example](https://docs.google.com/document/d/1lU8bmj-FcsJ1jwfSSHf9rJ-1MYiOdtP2KvWSH8yu0P0/edit#heading=h.vjcx67eaem0s)
+
+b. Cannot be placed in such a way that forces the sabers outside the 4x3 grid
+
+c. Cannot collide with other notes, walls, or 20ms of other bombs in the same line
+
+# 6. Lighting
+
+a. Maps should have sufficient lightning throughout the song
+
+b. Lighting cannot be extremely epileptic (intense flashing)
+
+   - This rule will be enforced based on “Intent”
+
+   - To avoid this rule being used, whenever there's flashing lights, have at least one of the main lights on to reduce the intensity
+
+c. The usage of tools such as lolighter is allowed
+
+
+
