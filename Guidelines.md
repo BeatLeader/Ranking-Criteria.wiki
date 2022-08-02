@@ -1,3 +1,5 @@
+Just some good practices, not against criteria or anything. For all intents and purposes, you can forget this page exists
+
 # 1. General
 
 a. Keep Difficulty names short and concise
