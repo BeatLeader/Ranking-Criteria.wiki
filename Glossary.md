@@ -1,6 +1,3 @@
-**The purpose of the Ranking criteria is to provide an objective standard to reference to help produce and rank fair maps.**
-
-# Glossary
 **4x3 Grid:** The 12 placement positions for a note
 
 **BPM:** Beats per minute. Defines the tempo of the map
