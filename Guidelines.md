@@ -1,6 +1,10 @@
 # 1. General
 
+a. Keep Difficulty names short and concise
+
 # 2. Patterns
+
+a. Keep angle changes at or less than 90°
 
 # 3. Notes
 
