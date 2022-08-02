@@ -23,7 +23,7 @@ g. No cold ends, at least 2 sec of time after the last object (notes, walls, bom
 h. Resets must be backed up by musical elements and stay consistent throughout the map; They must be intentional and not just a byproduct of another pattern (no triangle
 
 
-# 2. Patterns (multiple notes)
+# 2. Patterns
 
 a. Notes must be placed in a way that gives the player acceptable time to react to the note (400ms or more); Notes cannot be vision blocked by other notes, walls, or bombs
 
@@ -31,5 +31,17 @@ b. Swing speed should be consistent throughout a section of map and by extension
 
 c. Patterns must not encourage “[Hand Clapping](https://docs.google.com/document/d/1lU8bmj-FcsJ1jwfSSHf9rJ-1MYiOdtP2KvWSH8yu0P0/edit#heading=h.fvjykudg8542)”
 
+# 3. Notes
 
+a. Notes cannot be placed inside other notes, walls, or bombs.  [Example](https://docs.google.com/document/d/1lU8bmj-FcsJ1jwfSSHf9rJ-1MYiOdtP2KvWSH8yu0P0/edit#heading=h.8g1d84v1vh2y)
+
+b. Multiple notes of the same colour on the same swings cannot be parallel to each other. [Example](https://docs.google.com/document/d/1lU8bmj-FcsJ1jwfSSHf9rJ-1MYiOdtP2KvWSH8yu0P0/edit#heading=h.xi9imx6tpcmb)
+
+c. Notes cannot be placed in the path of a bomb or in the post swing path of another note. [Example](https://docs.google.com/document/d/1lU8bmj-FcsJ1jwfSSHf9rJ-1MYiOdtP2KvWSH8yu0P0/edit#heading=h.svomsqtm1895)
+
+d. Multiple notes of the same colour on the same snap cannot differ in cut direction from each other by more than 45 degrees. [Example](https://docs.google.com/document/d/1lU8bmj-FcsJ1jwfSSHf9rJ-1MYiOdtP2KvWSH8yu0P0/edit#heading=h.a9w4r92377q8).
+
+   - i. If the cut direction changes, the notes must be spaced apart by at least one grid space
+
+   - ii. The post-swing of last note in a slider/window should lead into the next note if it exists
 
