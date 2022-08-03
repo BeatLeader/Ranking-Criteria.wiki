@@ -29,11 +29,11 @@ h. Resets must be backed up by musical elements and stay consistent throughout t
 
 a. Notes must be placed in a way that gives the player acceptable time to react to the note (400ms or more); Notes cannot be vision blocked by other notes, walls, or bombs
 
-b. Swing speed should be consistent throughout a section of map and by extension, this means no “[Pauls](https://github.com/BeatLeader/ranking-criteria/wiki/Appendix#pauls)”.
+b. Swing speed should be consistent throughout a section of map.
+
+   - i. This includes [Pauls](https://github.com/BeatLeader/ranking-criteria/wiki/Appendix#pauls) and other similar patterns that involve the use of excessive notes to prolong a swing are not allowed
 
 c. Patterns must not encourage “[Hand Clapping](https://github.com/BeatLeader/ranking-criteria/wiki/Appendix#hand-claps)”
-
-d. No Pauls and other similar patterns that involve the use of excessive notes to prolong a swing 
 
 # 3. Notes
 [Object Interactions at the same time]
