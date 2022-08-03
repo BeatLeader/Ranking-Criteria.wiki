@@ -1,3 +1,4 @@
+Definitions can be found in the glossary [here](https://github.com/BeatLeader/Ranking-Criteria/wiki/Glossary)
 # 1. General
 
 a. Map must be setup correctly
