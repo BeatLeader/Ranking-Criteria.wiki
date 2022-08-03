@@ -68,9 +68,15 @@ Many players are physically unable to move out of the way of 2-3wide center wall
 
 ## **Rapid dodge walls**
 
+Walls that force the player to make sudden and abrupt head swings
+
 ![image9](https://user-images.githubusercontent.com/74268852/182623774-2bcceaf8-55f4-4a4a-b530-5b4d4c78d6f0.png)
 
+## Palm Ups
 
+A pattern that forces an uncomfortable palm up
 
+F = Forehand, B = Backhand
 
+![image](https://user-images.githubusercontent.com/74268852/182628338-334d3efb-06f5-4b07-b120-10665b380654.png)
 
