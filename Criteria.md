@@ -60,6 +60,8 @@ c. Walls must have a positive width
 
 d. Walls must have a positive duration
 
+e. Walls in the middle 2 lanes must have a duration of more than 13.8ms (based on 1/72th of a second)
+
 # 5. Bombs
 
 a. Cannot be placed in the swing path of another note. [Example](https://github.com/BeatLeader/Ranking-Criteria/wiki/Appendix#pre-cut-and-post-cute-swing-path)
