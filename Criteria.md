@@ -35,13 +35,13 @@ d. No Pauls and other similar patterns that involve the use of excessive notes t
 
 # 3. Notes [Object Interactions at the same time]
 
-a. Notes cannot be placed inside other notes, walls, or bombs.  [Example](https://github.com/BeatLeader/ranking-criteria/wiki/Appendix#hidden-objects)
+a. Notes cannot be placed inside other notes, walls, or bombs.  [Example](https://github.com/BeatLeader/Ranking-Criteria/wiki/Appendix#merged-objects)
 
 b. Multiple notes of the same colour on the same swings cannot be parallel to each other. [Example](https://github.com/BeatLeader/ranking-criteria/wiki/Appendix#parallel-notes)
 
-c. Notes cannot be placed in the path of a bomb or in the post swing path of another note. [Example](https://docs.google.com/document/d/1lU8bmj-FcsJ1jwfSSHf9rJ-1MYiOdtP2KvWSH8yu0P0/edit#heading=h.svomsqtm1895)
+c. Notes cannot be placed in the path of a bomb or in the post swing path of another note. [Example](https://github.com/BeatLeader/Ranking-Criteria/wiki/Appendix#pre-cut-and-post-cute-swing-path)
 
-d. Multiple notes of the same colour on the same snap cannot differ in cut direction from each other by more than 45 degrees. [Example](https://docs.google.com/document/d/1lU8bmj-FcsJ1jwfSSHf9rJ-1MYiOdtP2KvWSH8yu0P0/edit#heading=h.a9w4r92377q8).
+d. Multiple notes of the same colour on the same snap cannot differ in cut direction from each other by more than 45°. [Example](https://github.com/BeatLeader/Ranking-Criteria/wiki/Appendix#excessive-cut-direction-change).
 
    - i. If the cut direction changes, the notes must be spaced apart by at least one grid space
 
@@ -49,9 +49,9 @@ d. Multiple notes of the same colour on the same snap cannot differ in cut direc
 
 # 4. Walls
 
-a. Walls must not be placed in such a way that force the player to move to the outer lanes or to take damage [Example](https://docs.google.com/document/d/1lU8bmj-FcsJ1jwfSSHf9rJ-1MYiOdtP2KvWSH8yu0P0/edit#heading=h.h0ubge2252si)
+a. Walls must not be placed in such a way that force the player to move to the outer lanes or to take damage [Example](https://github.com/BeatLeader/Ranking-Criteria/wiki/Appendix#walls-that-force-damage)
 
-b. Dodge walls must not force the players head to move more than 3 times per second
+b. Dodge walls must not force the players head to move more than 3 times per second [Example](https://github.com/BeatLeader/Ranking-Criteria/wiki/Appendix#rapid-dodge-walls)
 
 c. Walls must have a positive width
 
@@ -59,11 +59,11 @@ d. Walls must have a positive duration
 
 # 5. Bombs
 
-a. Cannot be placed in the swing path of another note. [Example](https://docs.google.com/document/d/1lU8bmj-FcsJ1jwfSSHf9rJ-1MYiOdtP2KvWSH8yu0P0/edit#heading=h.vjcx67eaem0s)
+a. Cannot be placed in the swing path of another note. [Example](https://github.com/BeatLeader/Ranking-Criteria/wiki/Appendix#pre-cut-and-post-cute-swing-path)
 
 b. Cannot be placed in such a way that forces the sabers outside the 4x3 grid
 
-c. Cannot collide with other notes, walls, or 20ms of other bombs in the same line
+c. Cannot collide with other notes, walls or within 20ms of other bombs in the same line
 
 # 6. Lighting
 
