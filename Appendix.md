@@ -26,6 +26,7 @@ Where one or more of the notes are in the middle lane and facing towards each ot
 ![image16](https://user-images.githubusercontent.com/74268852/182622296-db52c703-7074-461f-b745-7fccbbf0b8e5.png)
 
 These are both Post note swing path abuse and a Hand clap
+
 ![image15](https://user-images.githubusercontent.com/74268852/182622427-0b1ac02a-884c-478f-92a8-9aefeac159f1.png)
 ![image14](https://user-images.githubusercontent.com/74268852/182622477-62fceff7-ae76-4a2b-a532-a6fdbaeba2dc.png)
 
