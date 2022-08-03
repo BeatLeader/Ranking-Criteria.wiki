@@ -21,7 +21,7 @@ f. No hot starts, at least 1.5 sec of time before any objects (notes, walls, bom
 
 g. No cold ends, at least 2 sec of time after the last objects (notes, bombs, or walls in the middle 2 lanes)
 
-h. Resets must be backed up by musical elements and stay consistent throughout the map; They must be intentional and not just a byproduct of another pattern (no triangle
+h. Resets must be backed up by musical elements and stay consistent throughout the map; They must be intentional and not just a byproduct of another pattern (no triangles)
 
 
 # 2. Patterns
