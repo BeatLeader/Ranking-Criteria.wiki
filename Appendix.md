@@ -52,6 +52,8 @@ This section which involves a paul forces an unnaturally slow swing in relation 
 
 These notes are visually hard to pick out, making them easy to miss, or to accidentally hit
 
+This note (in green circle) is hidden since the player will be on the left side of the wall, making the note very hard to see
+
 ![image11](https://user-images.githubusercontent.com/74268852/182623449-2a37e1b9-60dc-4743-97f8-f51262fe7eb3.png)
 
 ## **Merged Objects**
