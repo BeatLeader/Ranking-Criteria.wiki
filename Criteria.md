@@ -31,7 +31,7 @@ a. Notes must be placed in a way that gives the player acceptable time to react 
 
 b. Swing speed should be consistent throughout a section of map.
 
-   - i. This includes [Pauls](https://github.com/BeatLeader/ranking-criteria/wiki/Appendix#pauls) and other similar patterns that involve the use of excessive notes to prolong a swing and are not allowed
+   - i. This includes [Pauls](https://github.com/BeatLeader/ranking-criteria/wiki/Appendix#pauls) and other similar patterns that involve the use of excessive notes to prolong a swing and are not rankable
 
 c. Patterns must not encourage “[Hand Clapping](https://github.com/BeatLeader/ranking-criteria/wiki/Appendix#hand-claps)”
 
