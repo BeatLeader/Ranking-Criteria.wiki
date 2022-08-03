@@ -13,7 +13,7 @@ Nearly Every rule in Criteria was voted on by everyone that participated in the 
 
 Pauls and Poodles was discussed by everyone in ranking discussion including prominent poodle enjoyers
 
-## Ranking Flowchart
+## WIP Ranking Flowchart
 The process a map goes through before becoming officially ranked
 
 ![image](https://user-images.githubusercontent.com/74268852/182687511-a7017e1c-8971-46bc-9f1f-c8225f5bbc38.png)
