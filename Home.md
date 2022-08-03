@@ -29,3 +29,5 @@ The process a map goes through before becoming officially ranked
 - Riisi
 
 - Kel
+
+- Linzi
