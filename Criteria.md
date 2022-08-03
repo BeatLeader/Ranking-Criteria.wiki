@@ -27,17 +27,17 @@ h. Resets must be backed up by musical elements and stay consistent throughout t
 
 a. Notes must be placed in a way that gives the player acceptable time to react to the note (400ms or more); Notes cannot be vision blocked by other notes, walls, or bombs
 
-b. Swing speed should be consistent throughout a section of map and by extension, this means no “[Pauls](https://github.com/BeatLeader/nothing-here-no-peeking/wiki/Appendix#pauls)”.
+b. Swing speed should be consistent throughout a section of map and by extension, this means no “[Pauls](https://github.com/BeatLeader/ranking-criteria/wiki/Appendix#pauls)”.
 
-c. Patterns must not encourage “[Hand Clapping](https://github.com/BeatLeader/nothing-here-no-peeking/wiki/Appendix#hand-claps)”
+c. Patterns must not encourage “[Hand Clapping](https://github.com/BeatLeader/ranking-criteria/wiki/Appendix#hand-claps)”
 
 d. No Pauls and other similar patterns that involve the use of excessive notes to prolong a swing 
 
 # 3. Notes [Object Interactions at the same time]
 
-a. Notes cannot be placed inside other notes, walls, or bombs.  [Example](https://github.com/BeatLeader/nothing-here-no-peeking/wiki/Appendix#hidden-objects)
+a. Notes cannot be placed inside other notes, walls, or bombs.  [Example](https://github.com/BeatLeader/ranking-criteria/wiki/Appendix#hidden-objects)
 
-b. Multiple notes of the same colour on the same swings cannot be parallel to each other. [Example](https://github.com/BeatLeader/nothing-here-no-peeking/wiki/Appendix#parallel-notes)
+b. Multiple notes of the same colour on the same swings cannot be parallel to each other. [Example](https://github.com/BeatLeader/ranking-criteria/wiki/Appendix#parallel-notes)
 
 c. Notes cannot be placed in the path of a bomb or in the post swing path of another note. [Example](https://docs.google.com/document/d/1lU8bmj-FcsJ1jwfSSHf9rJ-1MYiOdtP2KvWSH8yu0P0/edit#heading=h.svomsqtm1895)
 
@@ -76,6 +76,3 @@ b. Lighting cannot be extremely epileptic (intense flashing)
    - To avoid this rule being used, whenever there's flashing lights, have at least one of the main lights on to reduce the intensity
 
 c. The usage of tools such as lolighter is allowed
-
-
-
