@@ -50,6 +50,7 @@ d. Multiple notes of the same colour on the same snap cannot differ in cut direc
 # 4. Walls
 
 a. Walls must not be placed in such a way that force the player to move to the outer lanes or to take damage [Example](https://docs.google.com/document/d/1lU8bmj-FcsJ1jwfSSHf9rJ-1MYiOdtP2KvWSH8yu0P0/edit#heading=h.h0ubge2252si)
+
 b. Dodge walls must not force the players head to move more than 3 times per second
 
 c. Walls must have a positive width
