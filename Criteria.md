@@ -10,7 +10,7 @@ a. Map must be setup correctly
 
 b. No NSFW, Controversial topics
 
-c. No Mismaps
+c. No Mismaps, mistakes, or other unintentional mapping
 
 d. No external mods or programs required
 
@@ -30,6 +30,8 @@ a. Notes must be placed in a way that gives the player acceptable time to react 
 b. Swing speed should be consistent throughout a section of map and by extension, this means no “[Pauls](https://docs.google.com/document/d/1lU8bmj-FcsJ1jwfSSHf9rJ-1MYiOdtP2KvWSH8yu0P0/edit#heading=h.am9hgjwkb6cn)”. [Example](https://docs.google.com/document/d/1lU8bmj-FcsJ1jwfSSHf9rJ-1MYiOdtP2KvWSH8yu0P0/edit#heading=h.am9hgjwkb6cn)
 
 c. Patterns must not encourage “[Hand Clapping](https://docs.google.com/document/d/1lU8bmj-FcsJ1jwfSSHf9rJ-1MYiOdtP2KvWSH8yu0P0/edit#heading=h.fvjykudg8542)”
+
+d. No Pauls and other similar patterns that involve the use of excessive notes to prolong a swing 
 
 # 3. Notes [Object Interactions at the same time]
 
