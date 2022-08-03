@@ -1,22 +1,20 @@
 # Images
 
-## **Pre-cut Swing Path**
+## **Pre-cut and Post-cute Swing Path**
 
-The Red note is in the pre-cut swing path of the Blue note
+The Red note is in the pre-cut swing path of the Blue note and the Blue note is in the post-cut swing path of the red note
 
 ![image10](https://user-images.githubusercontent.com/74268852/182621789-54441e55-d864-45c6-9771-fcf74112542c.png)
+
+The bomb is in the Blue note post-cut swing path
+
+![image6](https://user-images.githubusercontent.com/74268852/182622155-d7a4f7aa-2e77-46e3-8da5-7e78180cbe96.png)
 
 ## **Parallel Notes**
 
 These notes are near impossible to hit accurately 
 
 ![image2](https://user-images.githubusercontent.com/74268852/182621913-d44525ac-4e4c-4685-a9db-c31164c1a4a5.png)
-
-## **Post note swing path**
-
-The bomb is in the Blue note post-cut swing path
-
-![image6](https://user-images.githubusercontent.com/74268852/182622155-d7a4f7aa-2e77-46e3-8da5-7e78180cbe96.png)
 
 ## **Hand Claps**
 
@@ -61,6 +59,10 @@ This note (in green circle) is hidden since the player will be on the left side 
 These notes and bombs are inside the wall
 
 ![image1](https://user-images.githubusercontent.com/74268852/182623475-93be3cf8-73b8-4da4-bca7-af354b900f52.png)
+
+These notes are inside each other
+
+![image](https://user-images.githubusercontent.com/74268852/182634719-bc15b5c7-483b-4c68-acaf-e516cbe7bcd6.png)
 
 ## **Walls that force damage**
 
