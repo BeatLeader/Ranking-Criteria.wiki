@@ -23,7 +23,7 @@ g. No cold ends, at least 2 sec of time after the last object (notes, walls, bom
 h. Resets must be backed up by musical elements and stay consistent throughout the map; They must be intentional and not just a byproduct of another pattern (no triangle
 
 
-# 2. Patterns
+# 2. Patterns [Object interactions at different times]
 
 a. Notes must be placed in a way that gives the player acceptable time to react to the note (400ms or more); Notes cannot be vision blocked by other notes, walls, or bombs
 
@@ -31,7 +31,7 @@ b. Swing speed should be consistent throughout a section of map and by extension
 
 c. Patterns must not encourage “[Hand Clapping](https://docs.google.com/document/d/1lU8bmj-FcsJ1jwfSSHf9rJ-1MYiOdtP2KvWSH8yu0P0/edit#heading=h.fvjykudg8542)”
 
-# 3. Notes
+# 3. Notes [Object Interactions at the same time]
 
 a. Notes cannot be placed inside other notes, walls, or bombs.  [Example](https://docs.google.com/document/d/1lU8bmj-FcsJ1jwfSSHf9rJ-1MYiOdtP2KvWSH8yu0P0/edit#heading=h.8g1d84v1vh2y)
 
