@@ -44,9 +44,9 @@ A long string of notes that is meant to be played as a single long swing
 
 ## **Swing Speed Change**
 
-This section which involves a paul forces an unnaturally slow swing compared in relation to everything else around it
+This section which involves a paul forces an unnaturally slow swing in relation to everything else around it
 
-![image11](https://user-images.githubusercontent.com/74268852/182622935-39ecdffa-fe34-48be-a8ed-845ce05272a9.png)
+![image3](https://user-images.githubusercontent.com/74268852/182624906-e0ecc8bd-9571-441b-9f60-c48959bc6521.png)
 
 ## **Hidden Objects**
 
