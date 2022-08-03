@@ -11,7 +11,12 @@ The purpose of the Ranking criteria is to provide an objective standard to refer
 
 Nearly Every rule in Criteria was voted on by everyone that participated in the ranking discussion in the discord and were also passed onto many experienced players in the community including (but not limited to)
 
-1. Pauls and Poodles was discussed by everyone in ranking discussion including prominent poodle enjoyers
+Pauls and Poodles was discussed by everyone in ranking discussion including prominent poodle enjoyers
+
+## Ranking Flowchart
+The process a map goes through before becoming officially ranked
+
+![image](https://user-images.githubusercontent.com/74268852/182687511-a7017e1c-8971-46bc-9f1f-c8225f5bbc38.png)
 
 ## Criteria Contributors
 
