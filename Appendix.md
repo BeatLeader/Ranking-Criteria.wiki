@@ -32,9 +32,13 @@ These are both Post note swing path abuse and a Hand clap
 
 ## **Excessive cut direction change**
 
+Where cut direction differs by more than 45° on the same swing
+
 ![image5](https://user-images.githubusercontent.com/74268852/182622691-cd86d055-7fbc-4f45-9eca-e75c70c8670f.png)
 
 ## **Pauls**
+
+A long string of notes that is meant to be played as a single long swing
 
 ![image4](https://user-images.githubusercontent.com/74268852/182622785-12f60d68-c1c3-4dcb-ba63-d20dd9a2587e.png)
 
