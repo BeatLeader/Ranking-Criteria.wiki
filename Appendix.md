@@ -53,6 +53,11 @@ This section which involves a paul forces an unnaturally slow swing in relation 
 These notes are visually hard to pick out, making them easy to miss, or to accidentally hit
 
 ![image11](https://user-images.githubusercontent.com/74268852/182623449-2a37e1b9-60dc-4743-97f8-f51262fe7eb3.png)
+
+## **Merged Objects**
+
+These notes and bombs are inside the wall
+
 ![image1](https://user-images.githubusercontent.com/74268852/182623475-93be3cf8-73b8-4da4-bca7-af354b900f52.png)
 
 ## **Walls that force damage**
