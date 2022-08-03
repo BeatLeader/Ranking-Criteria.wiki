@@ -23,7 +23,8 @@ g. No cold ends, at least 2 sec of time after the last object (notes, walls, bom
 h. Resets must be backed up by musical elements and stay consistent throughout the map; They must be intentional and not just a byproduct of another pattern (no triangle
 
 
-# 2. Patterns [Object interactions at different times]
+# 2. Patterns
+[Object interactions at different times]
 
 a. Notes must be placed in a way that gives the player acceptable time to react to the note (400ms or more); Notes cannot be vision blocked by other notes, walls, or bombs
 
@@ -33,7 +34,8 @@ c. Patterns must not encourage “[Hand Clapping](https://github.com/BeatLeader/
 
 d. No Pauls and other similar patterns that involve the use of excessive notes to prolong a swing 
 
-# 3. Notes [Object Interactions at the same time]
+# 3. Notes
+[Object Interactions at the same time]
 
 a. Notes cannot be placed inside other notes, walls, or bombs.  [Example](https://github.com/BeatLeader/Ranking-Criteria/wiki/Appendix#merged-objects)
 
