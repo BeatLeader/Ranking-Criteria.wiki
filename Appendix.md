@@ -1,0 +1,71 @@
+# Images
+
+## **Pre-cut Swing Path**
+
+The Red note is in the pre-cut swing path of the Blue note
+
+![image10](https://user-images.githubusercontent.com/74268852/182621789-54441e55-d864-45c6-9771-fcf74112542c.png)
+
+## **Parallel Notes**
+
+These notes are near impossible to hit accurately 
+
+![image2](https://user-images.githubusercontent.com/74268852/182621913-d44525ac-4e4c-4685-a9db-c31164c1a4a5.png)
+
+## **Post note swing path**
+
+The bomb is in the Blue note post-cut swing path
+
+![image6](https://user-images.githubusercontent.com/74268852/182622155-d7a4f7aa-2e77-46e3-8da5-7e78180cbe96.png)
+
+## **Hand Claps**
+
+Where one or more of the notes are in the middle lane and facing towards each other at 90° or more
+
+![image8](https://user-images.githubusercontent.com/74268852/182622267-fb038ca9-ebe4-4eb5-85d2-252e2915e619.png)
+![image16](https://user-images.githubusercontent.com/74268852/182622296-db52c703-7074-461f-b745-7fccbbf0b8e5.png)
+
+These are both Post note swing path abuse and a Hand clap
+![image15](https://user-images.githubusercontent.com/74268852/182622427-0b1ac02a-884c-478f-92a8-9aefeac159f1.png)
+![image14](https://user-images.githubusercontent.com/74268852/182622477-62fceff7-ae76-4a2b-a532-a6fdbaeba2dc.png)
+
+## **Excessive cut direction change**
+
+![image5](https://user-images.githubusercontent.com/74268852/182622691-cd86d055-7fbc-4f45-9eca-e75c70c8670f.png)
+
+## **Pauls**
+
+![image4](https://user-images.githubusercontent.com/74268852/182622785-12f60d68-c1c3-4dcb-ba63-d20dd9a2587e.png)
+
+## **Swing Speed Change**
+
+This section which involves a paul forces an unnaturally slow swing compared in relation to everything else around it
+
+![image11](https://user-images.githubusercontent.com/74268852/182622935-39ecdffa-fe34-48be-a8ed-845ce05272a9.png)
+
+## **Hidden Objects**
+
+These notes are visually hard to pick out, making them easy to miss, or to accidentally hit
+
+![image11](https://user-images.githubusercontent.com/74268852/182623449-2a37e1b9-60dc-4743-97f8-f51262fe7eb3.png)
+![image1](https://user-images.githubusercontent.com/74268852/182623475-93be3cf8-73b8-4da4-bca7-af354b900f52.png)
+
+## **Walls that force damage**
+
+There is 0 or a very tiny gap between the walls, forcing the player to take damage
+
+![image12](https://user-images.githubusercontent.com/74268852/182623605-d8cc5e88-3ad7-4434-bd9c-94c3f2c3d3dc.png)
+![image7](https://user-images.githubusercontent.com/74268852/182623633-406bc360-a31f-4cab-8c4a-e049834db2e2.png)
+
+Many players are physically unable to move out of the way of 2-3wide center walls
+
+![image13](https://user-images.githubusercontent.com/74268852/182623701-820d3a0d-25f0-46eb-8038-08fb57a59727.png)
+
+## **Rapid dodge walls**
+
+![image9](https://user-images.githubusercontent.com/74268852/182623774-2bcceaf8-55f4-4a4a-b530-5b4d4c78d6f0.png)
+
+
+
+
+
