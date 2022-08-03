@@ -89,3 +89,14 @@ F = Forehand, B = Backhand
 
 ![image](https://user-images.githubusercontent.com/74268852/182628338-334d3efb-06f5-4b07-b120-10665b380654.png)
 
+## Far Reaching Notes
+
+Notes that are, far reaching :^)
+
+![image](https://user-images.githubusercontent.com/74268852/182635963-3dcaeb7a-afd7-4e24-a1b5-38645443d4b8.png)
+
+## Leading in Crouch walls
+
+The side walls remind the player that walls exist in the map
+
+![image](https://user-images.githubusercontent.com/74268852/182636747-7ea3f832-927b-4638-9142-583d93017a2b.png)
