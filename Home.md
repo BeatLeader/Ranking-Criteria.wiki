@@ -22,3 +22,5 @@ Nearly Every rule in Criteria was voted on by everyone that participated in the 
 - iPixelGalaxy
 
 - Riisi
+
+- Kel
