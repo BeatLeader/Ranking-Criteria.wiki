@@ -1,0 +1,1 @@
+Every RT member should have (obviously) read the criteria page
