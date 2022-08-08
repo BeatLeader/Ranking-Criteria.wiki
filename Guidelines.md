@@ -10,6 +10,8 @@ a. Keep angle changes at or less than 90°
 
 b. Palm ups are uncomfortable and should be used carefully [Example of a Palm up](https://github.com/BeatLeader/Ranking-Criteria/wiki/Appendix#palm-ups)
 
+c. Any speed changes should have a noticeable pattern change
+
 # 3. Notes
 
 a. Right handed notes should stay out of the left most lane and vice-versa [Example](https://github.com/BeatLeader/Ranking-Criteria/wiki/Appendix/#far-reaching-notes)
