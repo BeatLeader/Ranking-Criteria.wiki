@@ -18,7 +18,7 @@ These notes are near impossible to hit accurately
 
 ## **Hand Claps**
 
-Where one or more of the notes are in the middle lane and facing towards each other at 90° or more
+Where one or more of the notes are in the middle lane and facing towards each other at 90° or more. 
 
 ![image8](https://user-images.githubusercontent.com/74268852/182622267-fb038ca9-ebe4-4eb5-85d2-252e2915e619.png)
 ![image16](https://user-images.githubusercontent.com/74268852/182622296-db52c703-7074-461f-b745-7fccbbf0b8e5.png)
@@ -27,6 +27,15 @@ These are both Post note swing path abuse and a Hand clap
 
 ![image15](https://user-images.githubusercontent.com/74268852/182622427-0b1ac02a-884c-478f-92a8-9aefeac159f1.png)
 ![image14](https://user-images.githubusercontent.com/74268852/182622477-62fceff7-ae76-4a2b-a532-a6fdbaeba2dc.png)
+
+## **Hand Clap Exceptions**
+
+The exception being if the average direction of the 2 notes is the same as the corner direction it's in and the notes are on the correct sides in relation to each other
+
+The average direction is towards the bottom right, the two blocks are at the bottom most right most they can be with the blue note on the right and the red note on the left side, making this pattern legal
+
+![image](https://user-images.githubusercontent.com/74268852/183528514-d2953f7c-ab66-44f2-a49d-2980dd47e1df.png)
+
 
 ## **Excessive cut direction change**
 
