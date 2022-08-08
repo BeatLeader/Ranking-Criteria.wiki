@@ -15,7 +15,7 @@ c. No Mismaps, mistakes, or other unintentional mapping
 
 d. No external mods or programs required
 
-e. Overmapping is not allowed. Multiple swings cannot be represented by a single musical element e.g. A drum kick cannot be represented by 2 swings
+e. Overmapping is not allowed. There cannot be notes where there is no musical element e.g. an extra note between drum kicks
 
 f. No hot starts, at least 1.5 sec of time before any objects (notes, walls, bombs)
 
