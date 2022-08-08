@@ -37,6 +37,8 @@ b. Swing speed should be consistent throughout a section of map.
 
 c. Patterns must not encourage “[Hand Clapping](https://github.com/BeatLeader/ranking-criteria/wiki/Appendix#hand-claps)”
 
+  - i. With [this](https://github.com/BeatLeader/Ranking-Criteria/wiki/Appendix#hand-clap-exceptions) exception
+
 # 3. Notes
 [Object Interactions at the same time]
 
