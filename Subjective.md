@@ -6,7 +6,7 @@ a. Triangles by extension of rule [1.h](https://github.com/BeatLeader/Ranking-Cr
 
 # 2. Patterns
 
-a. Notes must be placed in a way that gives the player acceptable time to react to the note (400ms or more); Notes cannot be vision blocked by other notes, walls, or bombs
+a. Notes should be placed in a way that gives the player acceptable time to react to the note (400ms or more); Notes cannot be vision blocked by other notes, walls, or bombs
 
    - i. Objects hidden by walls as shown [here](https://github.com/BeatLeader/Ranking-Criteria/wiki/Appendix#hidden-objects) must not be used
 
