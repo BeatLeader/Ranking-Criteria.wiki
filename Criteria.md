@@ -39,7 +39,7 @@ b. Patterns must not encourage “[Hand Clapping](https://github.com/BeatLeader/
 
 a. Notes cannot be placed inside other notes, walls, or bombs.  [Example](https://github.com/BeatLeader/Ranking-Criteria/wiki/Appendix#merged-objects)
 
-b. Notes cannot be hidden behind walls or bombs. [Example}(https://github.com/BeatLeader/Ranking-Criteria/wiki/Appendix#hidden-objects)
+b. Notes cannot be hidden behind walls or bombs. [Example](https://github.com/BeatLeader/Ranking-Criteria/wiki/Appendix#hidden-objects)
 
 c. Multiple notes of the same colour on the same swings cannot be parallel to each other. [Example](https://github.com/BeatLeader/ranking-criteria/wiki/Appendix#parallel-notes)
 
