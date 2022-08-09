@@ -39,11 +39,13 @@ b. Patterns must not encourage “[Hand Clapping](https://github.com/BeatLeader/
 
 a. Notes cannot be placed inside other notes, walls, or bombs.  [Example](https://github.com/BeatLeader/Ranking-Criteria/wiki/Appendix#merged-objects)
 
-b. Multiple notes of the same colour on the same swings cannot be parallel to each other. [Example](https://github.com/BeatLeader/ranking-criteria/wiki/Appendix#parallel-notes)
+b. Notes cannot be hidden behind walls or bombs. [Example}(https://github.com/BeatLeader/Ranking-Criteria/wiki/Appendix#hidden-objects)
 
-c. Notes cannot be placed in the path of a bomb or in the post swing path of another note. [Example](https://github.com/BeatLeader/Ranking-Criteria/wiki/Appendix#pre-cut-and-post-cute-swing-path)
+c. Multiple notes of the same colour on the same swings cannot be parallel to each other. [Example](https://github.com/BeatLeader/ranking-criteria/wiki/Appendix#parallel-notes)
 
-d. Multiple notes of the same colour on the same swing cannot differ in cut direction from each other by more than 45°. [Example](https://github.com/BeatLeader/Ranking-Criteria/wiki/Appendix#excessive-cut-direction-change).
+d. Notes cannot be placed in the path of a bomb or in the post swing path of another note. [Example](https://github.com/BeatLeader/Ranking-Criteria/wiki/Appendix#pre-cut-and-post-cute-swing-path)
+
+e. Multiple notes of the same colour on the same swing cannot differ in cut direction from each other by more than 45°. [Example](https://github.com/BeatLeader/Ranking-Criteria/wiki/Appendix#excessive-cut-direction-change).
 
    - i. If the cut direction changes, the notes must be spaced apart by at least one full grid space
 
