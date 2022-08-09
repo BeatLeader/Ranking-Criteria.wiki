@@ -27,15 +27,11 @@ h. Resets must be backed up by musical elements and stay consistent throughout t
 # 2. Patterns
 [Object interactions at different times]
 
-a. Notes must be placed in a way that gives the player acceptable time to react to the note (400ms or more); Notes cannot be vision blocked by other notes, walls, or bombs
-
-   - i. Objects hidden by walls as shown [here](https://github.com/BeatLeader/Ranking-Criteria/wiki/Appendix#hidden-objects) must not be used
-
-b. Swing speed should be consistent throughout a section of map.
+a. Swing speed should be consistent throughout a section of map.
 
    - i. This includes [Pauls](https://github.com/BeatLeader/ranking-criteria/wiki/Appendix#pauls) and other similar patterns that involve the use of excessive notes to prolong a swing and are not rankable
 
-c. Patterns must not encourage “[Hand Clapping](https://github.com/BeatLeader/ranking-criteria/wiki/Appendix#hand-claps)”
+b. Patterns must not encourage “[Hand Clapping](https://github.com/BeatLeader/ranking-criteria/wiki/Appendix#hand-claps)”
 
   - i. With [this](https://github.com/BeatLeader/Ranking-Criteria/wiki/Appendix#hand-clap-exceptions) exception
 
