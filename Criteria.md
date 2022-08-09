@@ -48,7 +48,7 @@ b. Multiple notes of the same colour on the same swings cannot be parallel to ea
 
 c. Notes cannot be placed in the path of a bomb or in the post swing path of another note. [Example](https://github.com/BeatLeader/Ranking-Criteria/wiki/Appendix#pre-cut-and-post-cute-swing-path)
 
-d. Multiple notes of the same colour on the same snap cannot differ in cut direction from each other by more than 45°. [Example](https://github.com/BeatLeader/Ranking-Criteria/wiki/Appendix#excessive-cut-direction-change).
+d. Multiple notes of the same colour on the same swing cannot differ in cut direction from each other by more than 45°. [Example](https://github.com/BeatLeader/Ranking-Criteria/wiki/Appendix#excessive-cut-direction-change).
 
    - i. If the cut direction changes, the notes must be spaced apart by at least one full grid space
 
