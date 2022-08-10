@@ -17,5 +17,3 @@
 **Dodge wall(s):** Walls on the middle left or right side of the map
 
 **Pauls:** A pattern shown [here](https://docs.google.com/document/d/1lU8bmj-FcsJ1jwfSSHf9rJ-1MYiOdtP2KvWSH8yu0P0/edit#heading=h.am9hgjwkb6cn) that involve the use of excessive notes to prolong a swing.
-
-**Hand Clap:** One or more of the notes are in the middle lane and facing towards each other at 90° or more
