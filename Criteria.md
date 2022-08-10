@@ -43,9 +43,19 @@ b. Notes cannot be hidden behind walls or bombs. [Example](https://github.com/Be
 
 c. Multiple notes of the same colour on the same swings cannot be parallel to each other. [Example](https://github.com/BeatLeader/ranking-criteria/wiki/Appendix#parallel-notes)
 
-d. Notes cannot be placed in the path of a bomb or in the post swing path of another note. [Example](https://github.com/BeatLeader/Ranking-Criteria/wiki/Appendix#pre-cut-and-post-cute-swing-path)
+d Patterns must not encourage “[Hand Clapping](https://github.com/BeatLeader/ranking-criteria/wiki/Appendix#hand-claps)”
+   
+   - i. Where 1 of 2 or more notes of different colour are facing away from their home position (blue note facing the left or red note facing the right) and angled towards each other with an angles greater or equal to 90° UNLESS the average direction is the same as it's position
 
-e. Multiple notes of the same colour on the same swing cannot differ in cut direction from each other by more than 45°. [Example](https://github.com/BeatLeader/Ranking-Criteria/wiki/Appendix#excessive-cut-direction-change).
+   - ii. When 2 or more notes of different colour are facing away from their home position or towards each other at an angle greater or equal to 90° and has an average angle of  up or  down
+
+   - iii. When 2 or more notes are facing away from their home side and are angled towards or away from each other at 180° and are aligned positionally to each other
+
+   - iv. When there is one unit of horizontal space between 2 notes on the wrong side at the same time
+
+e. Notes cannot be placed in the path of a bomb or in the post swing path of another note. [Example](https://github.com/BeatLeader/Ranking-Criteria/wiki/Appendix#pre-cut-and-post-cute-swing-path)
+
+f. Multiple notes of the same colour on the same swing cannot differ in cut direction from each other by more than 45°. [Example](https://github.com/BeatLeader/Ranking-Criteria/wiki/Appendix#excessive-cut-direction-change).
 
    - i. If the cut direction changes, the notes must be spaced apart by at least one full grid space
 
