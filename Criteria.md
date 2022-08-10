@@ -30,10 +30,6 @@ a. Swing speed should be consistent throughout a section of map.
 
    - i. This includes [Pauls](https://github.com/BeatLeader/ranking-criteria/wiki/Appendix#pauls) and other similar patterns that involve the use of excessive notes to prolong a swing and are not rankable
 
-b. Patterns must not encourage “[Hand Clapping](https://github.com/BeatLeader/ranking-criteria/wiki/Appendix#hand-claps)”
-
-  - i. With [this](https://github.com/BeatLeader/Ranking-Criteria/wiki/Appendix#hand-clap-exceptions) exception
-
 # 3. Notes
 [Object Interactions at the same time]
 
