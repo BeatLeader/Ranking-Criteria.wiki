@@ -18,8 +18,6 @@ These notes are near impossible to hit accurately
 
 ## **Hand Claps**
 
-Where one or more of the notes are in the middle lane and facing towards each other at 90° or more. 
-
 ![image8](https://user-images.githubusercontent.com/74268852/182622267-fb038ca9-ebe4-4eb5-85d2-252e2915e619.png)
 ![image16](https://user-images.githubusercontent.com/74268852/182622296-db52c703-7074-461f-b745-7fccbbf0b8e5.png)
 
