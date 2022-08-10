@@ -11,11 +11,14 @@ The Criteria is split into 3 categories:
 
    - Green/Guidelines (criteria that holds no bearing on rankability but will be talked over during the feedback stage)
 
-# [Glossary](https://github.com/BeatLeader/Ranking-Criteria/wiki/Glossary)
-# [Red/Strict Criteria](https://github.com/BeatLeader/Ranking-Criteria/wiki/Criteria)
-# [Yellow/Subjective Criteria](https://github.com/BeatLeader/Ranking-Criteria/wiki/Subjective)
-# [Green/Guidelines](https://github.com/BeatLeader/Ranking-Criteria/wiki/Guidelines)
-# Disclaimer and Credits
+## [Glossary](https://github.com/BeatLeader/Ranking-Criteria/wiki/Glossary)
+## [Red/Strict Criteria](https://github.com/BeatLeader/Ranking-Criteria/wiki/Criteria)
+## [Yellow/Subjective Criteria](https://github.com/BeatLeader/Ranking-Criteria/wiki/Subjective)
+## [Green/Guidelines](https://github.com/BeatLeader/Ranking-Criteria/wiki/Guidelines)
+## Restrictions
+1. If you Update/Delete a map ranked from the Beatleader Process, you'll be banned from submitting or approving any future maps for rank
+
+## Disclaimer and Credits
 
 Nearly Every rule in Criteria was voted on by everyone that participated in the ranking discussion in the discord and were also passed onto many experienced players in the community including (but not limited to)
 
