@@ -14,6 +14,8 @@ a. Notes should be placed in a way that gives the player acceptable time to reac
 
 a. Lighting cannot be extremely epileptic (intense flashing)
 
-   - This rule will be enforced based on “Intent”
+   - This rule will be enforced based on “Intent”, but in practice, rarely actually enforced
+      
+      - Lightshows are not "intent"
 
    - To avoid this rule being used, whenever there's flashing lights, have at least one of the main lights on to reduce the intensity
