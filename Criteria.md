@@ -91,4 +91,4 @@ b. Lighting cannot be extremely epileptic (intense flashing)
 
    - To avoid this rule being used, whenever there's flashing lights, have at least one of the main lights on to reduce the intensity
 
-c. The usage of tools such as lolighter is allowed
+c. The usage of tools such as loli-lighter is allowed
