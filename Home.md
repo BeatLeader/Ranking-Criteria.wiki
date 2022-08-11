@@ -36,12 +36,20 @@ The process a map goes through before becoming officially ranked
 
 - LackWiz 
 
+- Reezonate
+
+- GalaxyMater
+
 - Skalx
 
 - iPixelGalaxy
+
+- DzRamen
 
 - Riisi
 
 - Kel
 
 - Linzi
+
+- Checkthepan
