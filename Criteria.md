@@ -34,9 +34,13 @@ a. Swing speed should be consistent throughout a section of map.
 
    - i. This includes [Pauls](https://github.com/BeatLeader/ranking-criteria/wiki/Appendix#pauls) and other similar patterns that involve the use of excessive notes to prolong a swing and are not rankable
 
-b. Notes must be placed in a way that gives the player acceptable time to react to the note (100ms or less OR 300ms or more)
-   
-   - i. If it's more than 300ms but less than 400ms, it's now handled in the [Yellow/Subjective](https://github.com/BeatLeader/Ranking-Criteria/wiki/Subjective#2-patterns) category
+b. Notes must be placed in a way that gives the player acceptable time to react to the note 
+
+   - i. 300ms or more of reaction time
+
+      - If it's more than 300ms but less than 400ms, it's now handled in the [Yellow/Subjective](https://github.com/BeatLeader/Ranking-Criteria/wiki/Subjective#2-patterns) category
+
+   - ii. 150ms or less if the note is in the outer columns
 
 # R3. Notes
 [Object Interactions at the same time]
