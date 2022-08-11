@@ -40,7 +40,7 @@ b. Notes must be placed in a way that gives the player acceptable time to react 
 
       - If it's more than 300ms but less than 400ms, it's now handled in the [Yellow/Subjective](https://github.com/BeatLeader/Ranking-Criteria/wiki/Subjective#2-patterns) category
 
-   - ii. 150ms or less if the note is in the outer columns
+   - ii. 150ms or less if the note that would be vision blocked is in the outer columns
 
 # R3. Notes
 [Object Interactions at the same time]
