@@ -11,6 +11,8 @@ a. Map must be setup correctly
 
    - iii. Correct Song info (author’s name, mapper(s) name, song name)
 
+   - iv. Appropriate  JD, NJS for each difficulty
+
 b. No NSFW, Controversial topics
 
 c. No Mismaps, mistakes, or other unintentional mapping
