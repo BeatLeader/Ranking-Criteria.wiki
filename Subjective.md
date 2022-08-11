@@ -10,7 +10,7 @@ a. Triangles by extension of rule [1.h](https://github.com/BeatLeader/Ranking-Cr
 
 a. Notes must be placed in a way that gives the player acceptable time to react to the note (400ms or more); Notes cannot be vision blocked by other notes, walls, or bombs and it cannot break [rule 2.b](https://github.com/BeatLeader/Ranking-Criteria/wiki/Criteria#2-patterns) in the Red/Criteria category
 
-   - i. One way to skirt around this rule is if the pattern before and after is repetitive or in other words, there is no new information required to read the notes after the vision block
+   - i. One way to skirt around this rule is if the pattern before and after is repetitive or in other words, there is no new information about the swing required to read the notes after the vision block
 
 # Y5. Bombs
 
