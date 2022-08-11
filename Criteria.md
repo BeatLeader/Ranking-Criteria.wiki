@@ -83,6 +83,8 @@ b. Cannot be placed in such a way that forces the sabers outside the 4x3 grid
 
 c. Cannot collide with other notes, walls or within 30ms of other bombs in the same line
 
+d. There must be sufficient lighting wherever bombs are present
+
 # R6. Lighting
 
 a. Maps should have sufficient lightning throughout the song
