@@ -36,9 +36,9 @@ a. Swing speed should be consistent throughout a section of map.
 
 b. Notes must be placed in a way that gives the player acceptable time to react to the note 
 
-   - i. 250ms or more of reaction time if the vision blocked note follows parody and is predictable from previous pattern information
+   - i. 250ms or more of reaction time if the vision blocked note follows parity and is predictable from previous pattern information
 
-   - ii. 400ms or more if the vision blocked note doesn't follow parody or is not predictable from previous pattern information 
+   - ii. 400ms or more if the vision blocked note doesn't follow parity or is not predictable from previous pattern information 
 
    - iii. 150ms or less if the note that would be vision blocked is in the outer columns
 
