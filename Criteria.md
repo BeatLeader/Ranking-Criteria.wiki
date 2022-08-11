@@ -11,8 +11,6 @@ a. Map must be setup correctly
 
    - iii. Correct Song info (author’s name, mapper(s) name, song name)
 
-   - iv. Have a reaction time of at least 350ms
-
 b. No NSFW, Controversial topics
 
 c. No Mismaps, mistakes, or other unintentional mapping
