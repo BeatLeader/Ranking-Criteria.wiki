@@ -14,7 +14,7 @@ The Criteria is split into 3 categories:
 ## [Glossary](https://github.com/BeatLeader/Ranking-Criteria/wiki/Glossary)
 ## [Red/Strict Criteria](https://github.com/BeatLeader/Ranking-Criteria/wiki/Criteria)
 ## [Yellow/Subjective Criteria](https://github.com/BeatLeader/Ranking-Criteria/wiki/Subjective)
-## [Green/Guidelines](https://github.com/BeatLeader/Ranking-Criteria/wiki/Guidelines)
+## [Green/Guidelines](https://github.com/BeatLeader/Ranking-Criteria/wiki/Guidelines) (not enforced)
 ## Restrictions
 1. If you Update/Delete a map ranked from the Beatleader Process, you'll be banned from submitting or approving any future maps for rank
 
