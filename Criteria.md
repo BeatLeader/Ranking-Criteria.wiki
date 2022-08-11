@@ -1,4 +1,6 @@
 Definitions can be found in the glossary [here](https://github.com/BeatLeader/Ranking-Criteria/wiki/Glossary)
+
+The Criteria here is STRICT. If theres anything in your map that breaks one of these, the map WILL be disqualified until a fix is uploaded
 # 1. General
 
 a. Map must be setup correctly
@@ -85,10 +87,4 @@ c. Cannot collide with other notes, walls or within 30ms of other bombs in the s
 
 a. Maps should have sufficient lightning throughout the song
 
-b. Lighting cannot be extremely epileptic (intense flashing)
-
-   - This rule will be enforced based on “Intent”
-
-   - To avoid this rule being used, whenever there's flashing lights, have at least one of the main lights on to reduce the intensity
-
-c. The usage of tools such as loli-lighter is allowed
+b. The usage of tools such as loli-lighter is allowed
