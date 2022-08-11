@@ -1,7 +1,7 @@
 Definitions can be found in the glossary [here](https://github.com/BeatLeader/Ranking-Criteria/wiki/Glossary)
 
 The Criteria here is STRICT. If theres anything in your map that breaks one of these, the map WILL be disqualified until a fix is uploaded
-# 1. General
+# R1. General
 
 a. Map must be setup correctly
    
@@ -25,7 +25,7 @@ g. No cold ends, at least 2 sec of time after the last objects (notes, bombs, or
 
 h. Resets must be backed up by musical elements and stay consistent throughout the map; They must be intentional and not just a byproduct of another pattern
 
-# 2. Patterns
+# R2. Patterns
 [Object interactions at different times]
 
 a. Swing speed should be consistent throughout a section of map.
@@ -36,7 +36,7 @@ b. Notes must be placed in a way that gives the player acceptable time to react 
    
    - i. If it's more than 300ms but less than 400ms, it's now handled in the [Yellow/Subjective](https://github.com/BeatLeader/Ranking-Criteria/wiki/Subjective#2-patterns) category
 
-# 3. Notes
+# R3. Notes
 [Object Interactions at the same time]
 
 a. Notes cannot be placed inside other notes, walls, or bombs.  [Example](https://github.com/BeatLeader/Ranking-Criteria/wiki/Appendix#merged-objects)
@@ -63,7 +63,7 @@ f. Multiple notes of the same colour on the same swing cannot differ in cut dire
 
    - ii. The post-swing of last note in a slider/window should lead into the next note if it exists
 
-# 4. Walls
+# R4. Walls
 
 a. Walls must not be placed in such a way that force the player to move to the outer lanes or to take damage [Example](https://github.com/BeatLeader/Ranking-Criteria/wiki/Appendix#walls-that-force-damage)
 
@@ -75,7 +75,7 @@ d. Walls must have a positive duration
 
 e. Walls in the middle 2 lanes must have a duration of more than 13.8ms (based on 1/72th of a second)
 
-# 5. Bombs
+# R5. Bombs
 
 a. Cannot be placed in the swing path of another note. [Example](https://github.com/BeatLeader/Ranking-Criteria/wiki/Appendix#pre-cut-and-post-cute-swing-path)
 
@@ -83,7 +83,7 @@ b. Cannot be placed in such a way that forces the sabers outside the 4x3 grid
 
 c. Cannot collide with other notes, walls or within 30ms of other bombs in the same line
 
-# 6. Lighting
+# R6. Lighting
 
 a. Maps should have sufficient lightning throughout the song
 
