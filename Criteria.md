@@ -95,4 +95,4 @@ c. Cannot collide with other notes, walls or within 30ms of other bombs in the s
 
 a. Maps should have sufficient lightning throughout the song
 
-b. The usage of tools such as loli-lighter is allowed
+b. The usage of tools such as lolighter is allowed
