@@ -65,9 +65,11 @@ e. Notes cannot be placed in the path of a bomb or in the post swing path of ano
 
 f. Multiple notes of the same colour on the same swing cannot differ in cut direction from each other by more than 45°. [Example](https://github.com/BeatLeader/Ranking-Criteria/wiki/Appendix#excessive-cut-direction-change).
 
-   - i. If the cut direction changes, the notes must be spaced apart by at least one full grid space
+   - i. If the cut direction changes mid swing AND there's only two notes in the swing, the notes must be spaced apart by at least one full grid space
 
-   - ii. The post-swing of last note in a slider/window should lead into the next note if it exists
+   - ii. If the cut direction changes mid swing AND there's 3 or more notes, any cut direction change must have the next note placed diagonally from the last.
+
+   - iii. The post-swing of last note in a slider/window should lead into the next note and it's cut direction if it exists
 
 # R4. Walls
 
