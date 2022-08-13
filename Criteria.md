@@ -89,9 +89,11 @@ e. Walls in the middle 2 lanes must have a duration of more than 13.8ms (based o
 
 a. Cannot be placed in the swing path of another note. [Example](https://github.com/BeatLeader/Ranking-Criteria/wiki/Appendix#pre-cut-and-post-cute-swing-path)
 
-b. Cannot be placed in such a way that forces the sabers outside the 4x3 grid
+b. There must be sufficient lighting wherever bombs are present
 
-c. Cannot collide with other notes, walls or within 30ms of other bombs in the same line
+c. Cannot be placed in such a way that forces the sabers outside the 4x3 grid
+
+d. Cannot collide with other notes, walls or within 30ms of other bombs in the same line
 
 # R6. Lighting
 
