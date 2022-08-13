@@ -8,6 +8,10 @@ a. Triangles by extension of rule [2.c](https://github.com/BeatLeader/Ranking-Cr
 
 b. Notes in the editor should align to some fraction of a beat
 
+# Y3. Notes
+
+a. Sliders block usage should be consistent. i.e. If the first note of a slider is an arrow, make every slider start with an arrow
+
 # Y6. Lighting
 
 a. Lighting cannot be extremely epileptic (intense flashing)
