@@ -6,11 +6,7 @@ a. Keep Difficulty names short and concise
 
 # G2. Patterns
 
-a. Keep angle changes at or less than 90°
-
-b. Palm ups are uncomfortable and should be used carefully [Example of a Palm up](https://github.com/BeatLeader/Ranking-Criteria/wiki/Appendix#palm-ups)
-
-c. Any speed changes should have a noticeable pattern change
+a. Any speed changes should have a noticeable pattern change
 
 # G3. Notes
 
