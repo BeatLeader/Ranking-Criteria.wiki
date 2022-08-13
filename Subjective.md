@@ -4,7 +4,7 @@ The criteria here is SUBJECTIVE. By default they apply, but with VERY good justi
 
 # Y1. General
 
-a. Triangles by extension of rule [1.h](https://github.com/BeatLeader/Ranking-Criteria/wiki/Criteria#1-general) ARE banned, but they can be justified through the use of bombs or other ways to convey a reset. In other words, resets still cannot exist on their own without some other visual aid
+a. Triangles by extension of rule [2.c](https://github.com/BeatLeader/Ranking-Criteria/wiki/Criteria#r2-patterns) ARE banned, but they can be justified through the use of bombs or other ways to convey a reset. In other words, resets still cannot exist on their own without some other visual aid
 
 # Y2. Patterns
 
