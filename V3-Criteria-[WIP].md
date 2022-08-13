@@ -14,4 +14,4 @@ c. Chain direction cannot change by more than 45°
 
 # Walls
 
-a. Walls must be full height
+a. Walls that are 2 vertical grid spots high are considered vision blocks
