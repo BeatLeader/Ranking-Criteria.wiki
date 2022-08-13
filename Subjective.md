@@ -6,10 +6,6 @@ The criteria here is SUBJECTIVE. By default they apply, but with VERY good justi
 
 a. Triangles by extension of rule [2.c](https://github.com/BeatLeader/Ranking-Criteria/wiki/Criteria#r2-patterns) ARE banned, but they can be justified through the use of bombs or other ways to convey a reset. In other words, resets still cannot exist on their own without some other visual aid
 
-# Y5. Bombs
-
-a. There must be sufficient lighting wherever bombs are present
-
 # Y6. Lighting
 
 a. Lighting cannot be extremely epileptic (intense flashing)
