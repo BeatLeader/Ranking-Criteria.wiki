@@ -19,13 +19,13 @@ c. No Mismaps, mistakes, or other unintentional mapping
 
 d. No external mods or programs required
 
-e. Overmapping is not allowed. There cannot be notes where there is no musical element e.g. an extra note between drum kicks
+e. Notes must be correctly timed
 
-f. No hot starts, at least 1.5 sec of time before any objects (notes, walls, bombs)
+f. Overmapping is not allowed. There cannot be notes where there is no musical element e.g. an extra note between drum kicks
 
-g. No cold ends, at least 2 sec of time after the last objects (notes, bombs, or walls in the middle 2 lanes)
+g. No hot starts, at least 1.5 sec of time before any objects (notes, walls, bombs)
 
-h. Resets must be backed up by musical elements and stay consistent throughout the map; They must be intentional and not just a byproduct of another pattern
+h. No cold ends, at least 2 sec of time after the last objects (notes, bombs, or walls in the middle 2 lanes)
 
 # R2. Patterns
 [Object interactions at different times]
@@ -41,6 +41,8 @@ b. Notes must be placed in a way that gives the player acceptable time to react 
    - ii. 400ms or more if the vision blocked note doesn't follow parity or is not predictable from previous pattern information 
 
    - iii. 150ms or less if the note that would be vision blocked is in the outer columns
+
+c. Resets must be backed up by musical elements and stay consistent throughout the map; They must be intentional and not just a byproduct of another pattern
 
 # R3. Notes
 [Object Interactions at the same time]
