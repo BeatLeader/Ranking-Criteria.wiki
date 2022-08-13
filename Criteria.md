@@ -19,13 +19,13 @@ c. No Mismaps, mistakes, or other unintentional mapping
 
 d. No external mods or programs required
 
-e. Notes must be correctly timed
+e. Notes must be correctly timed to a musical element
 
-f. Overmapping is not allowed. There cannot be notes where there is no musical element e.g. an extra note between drum kicks
+   - i. Overmapping is not allowed. There cannot be notes where there is no musical element e.g. an extra note between drum kicks
 
-g. No hot starts, at least 1.5 sec of time before any objects (notes, walls, bombs)
+f. No hot starts, at least 1.5 sec of time before any objects (notes, walls, bombs)
 
-h. No cold ends, at least 2 sec of time after the last objects (notes, bombs, or walls in the middle 2 lanes)
+g. No cold ends, at least 2 sec of time after the last objects (notes, bombs, or walls in the middle 2 lanes)
 
 # R2. Patterns
 [Object interactions at different times]
