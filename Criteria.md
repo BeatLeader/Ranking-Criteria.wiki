@@ -28,6 +28,8 @@ f. No hot starts, at least 1.5 sec of time before any objects (notes, walls, bom
 
 g. No cold ends, at least 2 sec of time after the last objects (notes, bombs, or walls in the middle 2 lanes)
 
+h. Only mapping that can be duplicated in the base game editor in any version of the game is rankable
+
 # R2. Patterns
 [Object interactions at different times]
 
