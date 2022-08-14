@@ -20,4 +20,4 @@ a. Crouch walls should be used sparingly and should be led in with side walls [E
 
 # G6. Lighting
 
-a. Try to use it, even loli-lighter is fine. Pitch black stages can be hard on the eyes
+a. Try to use it, even lolighter is fine. Pitch black stages can be hard on the eyes
