@@ -1,6 +1,6 @@
 Definitions can be found in the glossary [here](https://github.com/BeatLeader/Ranking-Criteria/wiki/Glossary)
 
-The criteria here is SUBJECTIVE. By default they apply, but with VERY good justification to by rankable. Prepare to have a lengthy conversation
+The criteria here is subjective. By default the rules here must be followed but with very good justification they can be ignored on a case-by-case basis. Prepare to have a lengthy conversation
 
 # Y1. General
 
