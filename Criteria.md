@@ -100,9 +100,13 @@ c. Cannot be placed in such a way that forces the sabers outside the 4x3 grid
 
 d. Cannot collide with other notes, walls or within 30ms of other bombs in the same line
 
-e. Bombs must be place in such a way that gives the player acceptable time to react to the bomb.
+e. Bombs must be place in such a way that gives the player acceptable time to react to the bomb. A bomb following parity means it stays out of the way without the player having to accommodate
 
-   - i. WIP
+   - i. 200ms or more of reaction time if the vision blocked bomb follows parity and is predictable from previous pattern information
+
+   - ii. 400ms or more if the vision blocked bomb doesn't follow parity or is not predictable from previous pattern information
+
+   - iii. 150ms or less if the bomb that would be vision blocked is in the outer columns
 
 # R6. Lighting
 
