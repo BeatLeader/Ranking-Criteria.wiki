@@ -96,6 +96,10 @@ c. Cannot be placed in such a way that forces the sabers outside the 4x3 grid
 
 d. Cannot collide with other notes, walls or within 30ms of other bombs in the same line
 
+e. Bombs must be place in such a way that gives the player acceptable time to react to the bomb.
+
+   - i. WIP
+
 # R6. Lighting
 
 a. Maps should have sufficient lightning throughout the song
