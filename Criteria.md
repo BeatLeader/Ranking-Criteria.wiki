@@ -1,6 +1,7 @@
 Definitions can be found in the glossary [here](https://github.com/BeatLeader/Ranking-Criteria/wiki/Glossary)
 
-The Criteria here is STRICT. If theres anything in your map that breaks one of these, the map WILL be disqualified until a fix is uploaded
+The Criteria here is strict, so your map should match everything listed
+
 # R1. General
 
 a. Map must be setup correctly
