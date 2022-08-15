@@ -10,9 +10,7 @@ a. Any speed changes should have a noticeable pattern change
 
 # G4. Walls
 
-a. Crouch walls should be used sparingly and should be led in with side walls [Example](https://github.com/BeatLeader/Ranking-Criteria/wiki/Appendix#leading-in-crouch-walls)
-
-# G5. Bombs
+a. Crouch walls should be led in with side walls [Example](https://github.com/BeatLeader/Ranking-Criteria/wiki/Appendix#leading-in-crouch-walls)
 
 # G6. Lighting
 
