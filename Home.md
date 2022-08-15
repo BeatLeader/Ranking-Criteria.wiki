@@ -18,6 +18,8 @@ The Criteria is split into 3 categories:
 ## Restrictions
 1. If you Update/Delete a map ranked from the Beatleader Process, you'll be banned from submitting or approving any future maps for rank
 
+   - i. You may submit an appeal after 1 year since the ban decision (appeal form not finished)
+
 ## Disclaimer and Credits
 
 Nearly Every rule in Criteria was voted on by everyone that participated in the ranking discussion in the discord and were also passed onto many experienced players in the community including (but not limited to)
