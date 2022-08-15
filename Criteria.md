@@ -66,7 +66,7 @@ d Patterns must not encourage “[Hand Clapping](https://github.com/BeatLeader/r
 
    - iv. When there is one unit of horizontal space between 2 notes on the wrong side at the same time with both left and right notes demanding a swing either away from home, straight up, straight down, or any combination of the 3
 
-e. Notes cannot be placed in the path of a bomb or in the post swing path of another note. [Example](https://github.com/BeatLeader/Ranking-Criteria/wiki/Appendix#pre-cut-and-post-cute-swing-path)
+e. Notes cannot be placed in the path of a bomb or in the pre-swing path of another note. [Example](https://github.com/BeatLeader/Ranking-Criteria/wiki/Appendix#pre-cut-and-post-cute-swing-path)
 
 f. Multiple notes of the same colour on the same swing cannot differ in cut direction from each other by more than 45°. [Example](https://github.com/BeatLeader/Ranking-Criteria/wiki/Appendix#excessive-cut-direction-change).
 
