@@ -14,10 +14,4 @@ a. Sliders block usage should be consistent. i.e. If the first note of a slider 
 
 # Y6. Lighting
 
-a. Lighting cannot be extremely epileptic (intense flashing)
-
-   - This rule will be enforced based on “Intent”, but in practice, rarely actually enforced
-      
-      - Lightshows are not "intent"
-
-   - To avoid this rule being used, whenever there's flashing lights, have at least one of the main lights on to reduce the intensity
+a. Lighting should not be extremely epileptic (extremely intense flashing)
