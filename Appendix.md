@@ -103,3 +103,11 @@ Notes that are, far reaching :^)
 The side walls remind the player that walls exist in the map
 
 ![image](https://user-images.githubusercontent.com/74268852/182636747-7ea3f832-927b-4638-9142-583d93017a2b.png)
+
+## Hitbox Abuse
+
+The hitbox of one notes overlaps the bad hitbox of the other note, making it incredibly easy to badcut
+
+![image](https://user-images.githubusercontent.com/74268852/184887781-617ec69a-31b3-4d62-82ab-9e44cb8e10d0.png)
+![image](https://user-images.githubusercontent.com/74268852/184887553-4252d6ed-3e69-430d-a253-c2e2b613f3a8.png)
+
