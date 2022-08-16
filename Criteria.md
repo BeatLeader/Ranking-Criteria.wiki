@@ -76,6 +76,8 @@ f. Multiple notes of the same colour on the same swing cannot differ in cut dire
 
    - iii. The post-swing of last note in a slider/window should lead into the next note and it's cut direction if it exists
 
+e. The hitbox of one note must not excessively overlap another note and cannot overlap the badcut hitbox of another note [Example](https://github.com/BeatLeader/Ranking-Criteria/wiki/Appendix#hitbox-abuse)
+
 # R4. Walls
 
 a. Walls must not be placed in such a way that force the player to move to the outer lanes or to take damage [Example](https://github.com/BeatLeader/Ranking-Criteria/wiki/Appendix#walls-that-force-damage)
