@@ -110,4 +110,4 @@ The top of the one note's good hitbox of one notes overlaps the top of the other
 
 ![image](https://user-images.githubusercontent.com/74268852/184887781-617ec69a-31b3-4d62-82ab-9e44cb8e10d0.png)
 ![image](https://user-images.githubusercontent.com/74268852/184887553-4252d6ed-3e69-430d-a253-c2e2b613f3a8.png)
-
+![image](https://user-images.githubusercontent.com/74268852/184900884-33542f26-6866-44c7-a28b-c337a3ca73e7.png)
