@@ -16,6 +16,6 @@
 
 **Dodge wall(s):** Walls on the middle left or right side of the map
 
-**Pauls:** A pattern shown [here](https://docs.google.com/document/d/1lU8bmj-FcsJ1jwfSSHf9rJ-1MYiOdtP2KvWSH8yu0P0/edit#heading=h.am9hgjwkb6cn) that involve the use of excessive notes to prolong a swing.
+**Pauls:** A pattern shown [here](https://github.com/BeatLeader/Ranking-Criteria/wiki/Appendix#pauls) that involve the use of excessive notes to prolong a swing.
 
 **Home** The origin side for each colour. The right side for right handed (blue) notes and the left side for left handed (red) notes
