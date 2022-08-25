@@ -18,4 +18,6 @@
 
 **Pauls:** A pattern shown [here](https://github.com/BeatLeader/Ranking-Criteria/wiki/Appendix#pauls) that involve the use of excessive notes to prolong a swing.
 
-**Home** The origin side for each colour. The right side for right handed (blue) notes and the left side for left handed (red) notes
+**Home:** The origin side for each colour. The right side for right handed (blue) notes and the left side for left handed (red) notes
+
+**Links:** In the context of chains, links are the following pieces after the first note
