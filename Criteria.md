@@ -76,7 +76,11 @@ f. Multiple notes of the same colour on the same swing cannot differ in cut dire
 
    - iii. The post-swing of last note in a slider/window should lead into the next note and it's cut direction if it exists
 
-g. The top of the one note's good hitbox overlaps the top of the other note's bad hitbox by more than 20% [Example](https://github.com/BeatLeader/Ranking-Criteria/wiki/Appendix#hitbox-abuse)
+g. Hitbox abusive patterns are not allowed, things like
+
+   - i. The top of the one note's good hitbox overlaps the top of the other note's bad hitbox by more than 20% [Example](https://github.com/BeatLeader/Ranking-Criteria/wiki/Appendix#hitbox-abuse)
+
+   - ii. In a slider, the swing-path of one hand cannot overlap the badcut hitbox of the other hand's notes by more than 20% if the note would still exist before it was hit by the correct hand [Example](https://github.com/BeatLeader/Ranking-Criteria/wiki/Appendix#slider-hitbox-abuse)
 
 # R4. Walls
 
