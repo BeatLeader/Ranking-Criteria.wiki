@@ -1,6 +1,6 @@
 # Images
 
-## **Pre-cut and Post-cute Swing Path**
+## **Pre-cut and Post-cut Swing Path**
 
 The Red note is in the pre-cut swing path of the Blue note and the Blue note is in the post-cut swing path of the red note
 
