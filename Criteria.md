@@ -14,7 +14,7 @@ a. Map must be setup correctly
 
    - iv. Appropriate  JD, NJS for each difficulty
 
-b. No NSFW, Controversial topics
+b. Mappers cannot add obscene content
 
 c. No Mismaps, mistakes, or other unintentional mapping
 
@@ -35,7 +35,7 @@ a. Swing speed should be consistent throughout a section of map.
 
    - i. This includes [Pauls](https://github.com/BeatLeader/ranking-criteria/wiki/Appendix#pauls) and other similar patterns that involve the use of excessive notes to prolong a swing and are not rankable
 
-b. Notes must be placed in a way that gives the player acceptable time to react to the note 
+b. Notes must be placed in a way that gives the player acceptable time to react to the note
 
    - i. 250ms or more of reaction time if the vision blocked note follows parity and is predictable from previous pattern information
 
