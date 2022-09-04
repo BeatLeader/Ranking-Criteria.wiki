@@ -16,9 +16,9 @@ a. Map must be setup correctly
 
 b. Maps cannot contain obscene content in the map metadata (description, thumbnail) or in the map itself through the use of bombs, walls, or notes.
 
-   - i. Slurs or other content in Official Published songs are allowed
+   - i. Slurs in __Official__ __Published__ songs is usually allowed only in the song itself.
 
-   - ii. Obscene content includes NSFW artwork, drug abuse, violence ect.
+   - ii. Obscene content includes NSFW artwork, drug abuse, violence, sexual references, ect.
 
 c. No Mismaps, mistakes, or other unintentional mapping
 
@@ -46,6 +46,8 @@ b. Notes must be placed in a way that gives the player acceptable time to react 
    - ii. 500ms or more if the vision blocked note doesn't follow parity or is not predictable from previous pattern information 
 
    - iii. 150ms or less if the note that would be vision blocked is in the outer columns
+
+   - iv. The swing after a vision blocked note cannot be vision blocked (within 750ms or less)
 
 c. Resets must be backed up by musical elements and stay consistent throughout the map; They must be intentional and not just a byproduct of another pattern
 
