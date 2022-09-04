@@ -14,7 +14,11 @@ a. Map must be setup correctly
 
    - iv. Appropriate  JD, NJS for each difficulty
 
-b. Mappers cannot add obscene content
+b. Maps cannot contain obscene content in the map metadata (description, thumbnail) or in the map itself through the use of bombs, walls, or notes.
+
+   - i. Slurs or other content in Official Published songs are allowed
+
+   - ii. Obscene content includes NSFW artwork, drug abuse, violence ect.
 
 c. No Mismaps, mistakes, or other unintentional mapping
 
