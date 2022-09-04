@@ -47,8 +47,6 @@ b. Notes must be placed in a way that gives the player acceptable time to react 
 
    - iii. 150ms or less if the note that would be vision blocked is in the outer columns
 
-   - iv. The swing after a vision blocked note cannot be vision blocked (within 750ms or less)
-
 c. Resets must be backed up by musical elements and stay consistent throughout the map; They must be intentional and not just a byproduct of another pattern
 
    - For resets without bombs, consistent usage implies they are used before the 1/3 mark of a song, or within 30 seconds of the map, whichever is longer
