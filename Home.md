@@ -7,7 +7,7 @@ The Criteria is split into 3 categories:
 
    - Red/Strict Criteria (criteria that cannot be broken)
 
-   - Yellow/Subjective Criteria (criteria that requires justification to be rankable. Prepare to have a lengthy conversation)
+   - Yellow/Subjective Criteria (criteria that requires justification to be rankable)
 
    - Green/Guidelines (criteria that holds no bearing on rankability but will be mentioned during the feedback stage)
 
