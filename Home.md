@@ -26,6 +26,10 @@ Nearly Every rule in Criteria was voted on by everyone that participated in the 
 
 Pauls and Poodles was discussed by everyone in ranking discussion including prominent poodle enjoyers
 
+Any map that's dependent on other mods cannot be ranked. If the mod was depreciated or not maintained would result in maps being unplayable
+
+Interactable walls (walls in the middle lanes) have a minimum length because the game only calculates damage and combo-loss on a frame-by-frame basis
+
 ## Ranking Flowchart
 
 ![image](https://user-images.githubusercontent.com/74268852/184196928-04827914-2382-4906-b29d-76b44bb02290.png)
