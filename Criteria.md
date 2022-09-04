@@ -12,7 +12,7 @@ a. Map must be setup correctly
 
    - iii. Correct Song info (author’s name, mapper(s) name, song name)
 
-   - iv. Appropriate  JD, NJS for each difficulty
+   - iv. Appropriate  JD, NJS for each difficulty.
 
 b. Maps cannot contain obscene content in the map metadata (description, thumbnail) or in the map itself through the use of bombs, walls, or notes.
 
