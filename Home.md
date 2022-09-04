@@ -9,7 +9,7 @@ The Criteria is split into 3 categories:
 
    - Yellow/Subjective Criteria (criteria that requires justification to be rankable)
 
-   - Green/Guidelines (criteria that holds no bearing on rankability but will be mentioned during the feedback stage)
+   - Green/Guidelines (criteria that holds no bearing on rankability but may be mentioned during the feedback stage)
 
 ## [Glossary](https://github.com/BeatLeader/Ranking-Criteria/wiki/Glossary)
 ## [Red/Strict Criteria](https://github.com/BeatLeader/Ranking-Criteria/wiki/Criteria)
