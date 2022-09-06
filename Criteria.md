@@ -86,6 +86,8 @@ g. Hitbox abusive patterns are not allowed, things like
 
    - ii. In a slider, the swing-path of one hand cannot overlap the badcut hitbox of the other hand's notes by more than 20% if the note would still exist before it was hit by the correct hand [Example](https://github.com/BeatLeader/Ranking-Criteria/wiki/Appendix#slider-hitbox-abuse)
 
+h. Both notes in the windows need to be at the same time for proper note alignment
+
 # R4. Walls
 
 a. Walls must not be placed in such a way that force the player to move to the outer lanes or to take damage [Example](https://github.com/BeatLeader/Ranking-Criteria/wiki/Appendix#walls-that-force-damage)
