@@ -28,7 +28,7 @@ e. Notes must be correctly timed to a musical element
 
    - i. Overmapping is not allowed. There cannot be notes where there is no musical element e.g. an extra note between drum kicks
 
-f. No hot starts, at least 1.5 sec of time before any objects (notes, walls, bombs)
+f. No hot starts, at least 1.33 sec of time before any objects (notes, walls, bombs)
 
 g. No cold ends, at least 2 sec of time after the last objects (notes, bombs, or walls in the middle 2 lanes)
 
