@@ -80,7 +80,7 @@ f. Multiple notes of the same colour on the same swing cannot differ in cut dire
 
    - iii. The post-swing of last note in a slider/window should lead into the next note and it's cut direction if it exists
 
-      - This includes improperly aligned windows
+      - This includes improperly aligned window notes/hitboxes
 
 g. Hitbox abusive patterns are not allowed, things like
 
