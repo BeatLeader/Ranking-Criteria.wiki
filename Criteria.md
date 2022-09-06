@@ -86,7 +86,7 @@ g. Hitbox abusive patterns are not allowed, things like
 
    - ii. In a slider, the swing-path of one hand cannot overlap the badcut hitbox of the other hand's notes by more than 20% if the note would still exist before it was hit by the correct hand [Example](https://github.com/BeatLeader/Ranking-Criteria/wiki/Appendix#slider-hitbox-abuse)
 
-h. Both notes in angle snapped windows need to be at the same time for proper note and hitbox alignment
+h. If windows are placed diagonally, they must be angle snapped (on the same beat/time)
 
 # R4. Walls
 
