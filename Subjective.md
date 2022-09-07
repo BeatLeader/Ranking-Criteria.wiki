@@ -4,7 +4,7 @@ The criteria here is subjective. By default the rules here must be followed but 
 
 # Y1. General
 
-a. Triangles by extension of rule [2.c](https://github.com/BeatLeader/Ranking-Criteria/wiki/Criteria#r2-patterns) ARE banned, but they can be allowed through the use of bombs or other ways to convey a reset. In other words, resets still cannot exist on their own without some other visual aid
+a. Triangles by extension of rule [2.c](https://github.com/BeatLeader/Ranking-Criteria/wiki/Criteria#r2-patterns) ARE banned without some other musical aid
 
 b. Notes in the editor should align to some fraction of a beat
 
