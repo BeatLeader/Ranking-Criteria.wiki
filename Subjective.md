@@ -4,11 +4,13 @@ The criteria here is subjective. By default the rules here must be followed but 
 
 # Y1. General
 
-a. Triangles by extension of rule [2.c](https://github.com/BeatLeader/Ranking-Criteria/wiki/Criteria#r2-patterns) ARE banned without some other musical aid
+a. Triangles on their own by extension of rule [2.c](https://github.com/BeatLeader/Ranking-Criteria/wiki/Criteria#r2-patterns) ARE banned
+
+   - In other words, resets caused by triangles must include a musical element
 
 b. Notes in the editor should align to some fraction of a beat
 
-c. Should have 1.5 sec of time before any objects (notes, walls, bombs)
+c. Should have 1.5 sec of time at the beginning of the map before any objects (notes, walls, bombs)
 
 # Y3. Notes
 
