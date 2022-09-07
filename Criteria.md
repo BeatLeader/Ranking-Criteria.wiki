@@ -53,6 +53,8 @@ c. Resets must be backed up by musical elements and stay consistent throughout t
 
    - For resets without bombs, consistent usage implies they are used before the 1/3 mark of a song, or within 30 seconds of the map, whichever is longer
 
+   - Resets caused by triangles must be accompanied by a musical element
+
 # R3. Notes
 [Object Interactions at the same time]
 
