@@ -24,7 +24,7 @@ The Criteria is split into 3 categories:
 
 Nearly Every rule in Criteria was voted on by everyone that participated in the ranking discussion in the discord and were also passed onto many experienced players in the community including (but not limited to)
 
-Pauls and Poodles we're discussed by everyone in ranking discussion including prominent poodle enjoyers
+Pauls and Poodles were discussed by everyone in ranking discussion including prominent poodle enjoyers
 
 Any map that's dependent on other mods cannot be ranked. If the mod was depreciated or not maintained would result in maps being unplayable
 
