@@ -14,6 +14,8 @@ c. Chain direction cannot change by more than 45°
 
 d. Chains must have at least one link (cannot be just the beginning part)
 
+e. Chains are considered vision blocks then x density of links
+
 # Walls
 
 a. Walls that are 2 vertical grid spots high are considered vision blocks
