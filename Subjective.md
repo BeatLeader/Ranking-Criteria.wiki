@@ -6,7 +6,7 @@ The criteria here is subjective. By default the rules here must be followed but 
 
 a. Triangles on their own by extension of rule [2.c](https://github.com/BeatLeader/Ranking-Criteria/wiki/Criteria#r2-patterns) ARE banned
 
-   - In other words, resets caused by triangles must include a musical element
+   - In other words, resets caused by triangles must be accompanied by a musical element
 
 b. Notes in the editor should align to some fraction of a beat
 
