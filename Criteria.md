@@ -55,7 +55,7 @@ c. Resets must be backed up by musical elements and stay consistent throughout t
 
       - Early on implies they are used before the 1/3 mark of a song, or within 30 seconds of the map, whichever is longer
 
-   - ii. Resets caused by triangles must be accompanied by the same musical element that was used for the notes of the triangle
+   - ii. Resets caused by triangles must be accompanied by the same musical elements that was used for the notes of the triangle
 
 # R3. Notes
 [Object Interactions at the same time]
