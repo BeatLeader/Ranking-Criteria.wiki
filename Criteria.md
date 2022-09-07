@@ -51,7 +51,9 @@ b. Notes must be placed in a way that gives the player acceptable time to react 
 
 c. Resets must be backed up by musical elements and stay consistent throughout the map; They must be intentional and not just a byproduct of another pattern
 
-   - i. For resets without bombs, consistent usage implies they are used before the 1/3 mark of a song, or within 30 seconds of the map, whichever is longer
+   - i. Resets must have visual aid through the use of bombs unless they are introduced early on.
+
+      - Early on implies they are used before the 1/3 mark of a song, or within 30 seconds of the map, whichever is longer
 
    - ii. Resets caused by triangles must be accompanied by a musical element
 
