@@ -12,6 +12,8 @@ b. Should have 1.5 sec of time at the beginning of the map before any objects (n
 
 a. Sliders block usage should be consistent. i.e. If the first note of a slider is an arrow, make every slider start with an arrow
 
+b. All sliders should use the same precision when spacing notes
+
 # Y6. Lighting
 
 a. Lighting should not be extremely epileptic (extremely intense flashing)
