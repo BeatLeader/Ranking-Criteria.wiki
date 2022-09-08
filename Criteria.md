@@ -37,9 +37,13 @@ g. No cold ends, at least 2 sec of time after the last objects (notes, bombs, or
 # R2. Patterns
 [Object interactions at different times]
 
-a. Swing speed should be consistent throughout a section of map.
+a. Swing speed should be consistent throughout the map.
 
-   - i. This includes [Pauls](https://github.com/BeatLeader/ranking-criteria/wiki/Appendix#pauls) and other similar patterns that involve the use of excessive notes to prolong a swing and are not rankable
+   - i. [Pauls](https://github.com/BeatLeader/ranking-criteria/wiki/Appendix#pauls) and other similar patterns that involve the use of excessive notes to prolong a swing are not rankable
+
+   - ii. All sliders must use the same precision when spacing notes
+
+      - Sliders of 3 or more notes must have equal spacing between notes
 
 b. Notes must be placed in a way that gives the player acceptable time to react to the note
 
