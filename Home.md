@@ -16,9 +16,13 @@ The Criteria is split into 3 categories:
 ## [Yellow/Subjective Criteria](https://github.com/BeatLeader/Ranking-Criteria/wiki/Subjective)
 ## [Green/Guidelines](https://github.com/BeatLeader/Ranking-Criteria/wiki/Guidelines) (not enforced)
 ## Restrictions
-1. If you Update/Delete a map ranked from the Beatleader Process, you'll be banned from submitting or approving any future maps for rank
+1. If you Update/Delete a map ranked from the Beatleader Process, you'll be banned from submitting or approving any future maps for rank. You may submit an appeal after X time since the ban decision (appeal form not finished)
 
-   - i. You may submit an appeal after 1 year since the ban decision (appeal form not finished)
+   - 1st offense: 6 month + acknowledgement
+
+   - 2nd offense: 1 year + appeal
+
+   - 3rd offense: 2 years + appeal
 
 ## Disclaimer and Credits
 
