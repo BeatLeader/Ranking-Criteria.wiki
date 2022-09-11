@@ -16,13 +16,35 @@ The Criteria is split into 3 categories:
 ## [Yellow/Subjective Criteria](https://github.com/BeatLeader/Ranking-Criteria/wiki/Subjective)
 ## [Green/Guidelines](https://github.com/BeatLeader/Ranking-Criteria/wiki/Guidelines) (not enforced)
 ## Restrictions
-1. If you Update/Delete a map ranked from the Beatleader Process, you'll be banned from submitting or approving any future maps for rank. You may submit an appeal after X time since the ban decision (appeal form not finished)
+Breaking any of these restrictions will be recorded and result in disciplinary action.
 
-   - 1st offense: 6 month + acknowledgement
+The length of the appeal wait time will depend on previous offense history
 
-   - 2nd offense: 1 year + appeal
+1. Updating/Deleting a map ranked from the Beatleader Process
 
-   - 3rd offense: 2 years + appeal
+2. Failure to disclose any collaborations on Beatsaver
+
+3. Ban-evasion
+
+In cases where a banned mapper collaborates with a ranked mapper with no disclosure
+
+   - The Ranked mapper will have this offence recorded and will be banned
+
+   - The Banned mapper will have this offence recorded on top of the existing one and will have the corresponding time added to their current ban time
+
+Offense(s) and corresponding appeal wait times
+
+   - 1st offense: 6 month ban* + acknowledgement
+
+   - 2nd offense: 1 year ban* + appeal
+
+   - 3rd offense: 2 years ban* + appeal
+
+To be considered eligible to collaborate with a banned mapper, you must have at least 3 ranked mapsets of which 1 must have been ranked for 6 or more months before the ban
+
+*Bans are uploader only.
+
+Appeals form is not currently available
 
 ## Disclaimer and Credits
 
