@@ -40,7 +40,7 @@ Offense(s) and corresponding appeal wait times
 
    - 3rd offense: 2 years ban* + appeal
 
-To be considered eligible to collaborate with a banned mapper, you must have: 
+To be considered eligible to collaborate with a banned mapper, you must have both: 
 
    - At least 3 ranked mapsets 
 
