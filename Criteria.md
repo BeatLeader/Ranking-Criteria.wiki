@@ -72,7 +72,7 @@ d Patterns must not encourage “[Hand Clapping](https://github.com/BeatLeader/r
    
    - i. Where 1 of 2 or more notes of different colour are facing away from their home position (blue note facing the left or red note facing the right) and angled towards each other with an angles greater or equal to 90° UNLESS the average direction is the same as it's position
 
-   - ii. When 2 or more notes of different colour are facing away from their home position or towards each other at an angle greater or equal to 90° and has an average angle of  up or  down
+   - ii. When 2 or more notes of different colour on the same column are facing away from their home position or towards each other at an angle greater or equal to 90° and has an average angle of  up or  down
 
    - iii. When 2 or more notes are facing away from their home side and are angled towards or away from each other at 180° and are aligned positionally to each other
 
