@@ -61,7 +61,7 @@ c. Resets must be backed up by musical elements and stay consistent throughout t
 
    - ii. Resets caused by triangles must be accompanied by the same musical elements that was used for the notes of the triangle
 
-d. During alternating handplay, the saber's final position after hitting a block(s) must not be in the same position as an opposing coloured block within X meters
+d. During alternating handplay, the saber's final position after hitting a block(s) must not be in the same position as the next opposing coloured block within X meters
 
 # R3. Notes
 [Object Interactions at the same time]
