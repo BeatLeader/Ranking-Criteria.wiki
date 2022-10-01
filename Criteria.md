@@ -114,7 +114,7 @@ e. Walls shorter than 13.8ms (based on 1/72th of a second) in the middle 2 lanes
 
    - trail behind legal walls (walls with duration of more than 13.8ms) by no more than 250ms or
 
-   - trail behind other walls in the same lane by no more than 100ms
+   - trail behind other walls in the same lane by no more than 100ms upto a maximum of 500ms from the original >13.8ms wall
 
 # R5. Bombs
 
