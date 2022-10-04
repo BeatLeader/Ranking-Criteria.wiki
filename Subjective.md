@@ -14,6 +14,8 @@ a. Sliders block usage should be consistent. i.e. If the first note of a slider 
 
 b. All sliders should use the same precision when spacing notes
 
+c. Precision used for sliders should be reasonable
+
 # Y6. Lighting
 
 a. Lighting should not be extremely epileptic (extremely intense flashing)
