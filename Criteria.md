@@ -34,7 +34,7 @@ f. No hot starts, at least 1.33 sec of time before any interactable-objects*
 
 g. No cold ends, at least 2 sec of time after the last interactable-objects*
 
-*notes, bombs, or walls in the middle 2 lanes
+*all notes, all bombs, or walls in the middle 2 lanes
 
 # R2. Patterns
 [Object interactions at different times]
