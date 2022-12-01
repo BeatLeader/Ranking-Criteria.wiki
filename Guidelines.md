@@ -1,9 +1,5 @@
 Just some good practices, not against criteria or anything. For all intents and purposes, you can forget this page exists
 
-# G1. General
-
-a. Keep Difficulty names short and concise
-
 # G2. Patterns
 
 a. Any speed changes should have a noticeable pattern change
