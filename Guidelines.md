@@ -11,7 +11,3 @@ a. Any speed changes should have a noticeable pattern change
 # G4. Walls
 
 a. Crouch walls should be led in with side walls [Example](https://github.com/BeatLeader/Ranking-Criteria/wiki/Appendix#leading-in-crouch-walls)
-
-# G6. Lighting
-
-a. Try to use it, even lolighter is fine. Pitch black stages can be hard on the eyes
