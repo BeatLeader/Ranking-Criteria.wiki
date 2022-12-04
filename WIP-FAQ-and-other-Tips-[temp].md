@@ -9,6 +9,11 @@
 
    - If you are taking advange of the "scenes" function in Camera 2, make sure you have at least 1 camera with the replay scene assignment
 
+### How do I hide the UI on desktop?
+   - Press H 
+
+   - Open the UI elements menu to toggle specific elements to hide (Seek bar doesn't hide yet)
+
 ## PP System
 ### I got [x] pp from map but my total only went up by [smaller than x] amount!
 Map PP and total PP are calculated differently
@@ -29,7 +34,8 @@ Map PP and total PP are calculated differently
 
 
 ## Extra Features
-
+### Leaderboard
+   - Click your profile picture at the top right to show metric toggles
 
 
 # Tips for getting your map noticed by RT:
