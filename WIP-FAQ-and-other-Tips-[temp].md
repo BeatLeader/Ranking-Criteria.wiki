@@ -24,7 +24,7 @@ Map PP and total PP are calculated differently
 
       - Top play gives 100% Map PP towards your total, 2nd top play gives 96.5%, 3rd top play gives 93.12%. 
 
-        Formula used is Map PP * 0.965^(n-1) 
+        Formula used is Map PP * 0.965^^(n-1) 
 
         For example, say you got 370.2pp on a map and it's your 5th best play: 370.2pp * 0.965(5-1) = 321.03pp. 321.03pp would be added to your total ONLY if you just started playing.
 
