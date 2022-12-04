@@ -26,7 +26,7 @@ Map PP and total PP are calculated differently
 
         Formula used is Map PP * 0.965^(n-1) 
 
-        For example, say you got 370.2pp on a map and it's your 5th best play: 370.2pp * 0.965(5-1) = 321.03pp. 321.03pp would be added to your total ONLY if you just started playing.
+        For example, say you got 370.2pp on a map and it's your 5th best play: 370.2pp * 0.965^(5-1) = 321.03pp. 321.03pp would be added to your total ONLY if you just started playing.
 
         However in most cases, your new shiny top play also just de-valued every play under it, making the total pp gained much smaller than you imagined it to be.
 
