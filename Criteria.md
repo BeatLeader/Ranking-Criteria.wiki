@@ -10,11 +10,7 @@ a. Map must be setup correctly
 
    - ii. Correct Audio Offset to match beat as best as possible
 
-   - iii. Correct Song info (author’s name, mapper(s) name, song name)
-
-   - iv. Appropriate  JD, NJS for each difficulty.
-
-   - v. Difficulty names cannot overlap other difficulty names or extend past the diffulity name box
+   - iii. Appropriate  JD, NJS for each difficulty.
 
 b. Maps cannot contain obscene content in the map metadata (description, thumbnail) or in the map itself through the use of bombs, walls, or notes.
 
@@ -32,7 +28,9 @@ e. Notes must be correctly timed to a musical element
 
 f. No hot starts, at least 1.33 sec of time before any interactable-objects*
 
-g. No cold ends, at least 2 sec of time after the last interactable-objects*
+g. No cold ends, at least 0.75 sec of time after the last interactable-objects*
+
+h. Minimum map duration is 45sec (from first note to last note)
 
 *all notes, all bombs, or walls in the middle 2 lanes
 
@@ -137,3 +135,61 @@ e. Bombs must be place in such a way that gives the player acceptable time to re
 a. Maps should have sufficient lightning throughout the song
 
 b. The usage of tools such as lolighter is allowed
+
+# R7. Metadata criteria
+
+a. Song name is the name of the song from the official metadata
+
+   - Nuclear Star
+
+   - Up and Down
+
+   - Chou*Chou*Kou*Soku*De*Mae*Sai*Soku!!! Speed*Star*Kanade
+
+b. If the song name of the official metadata is not searchable (does not use Latin characters), use official translations or romanization if available
+
+   - "カワキヲアメク" would become "Kawaki wo Ameku" (romanization) OR "Crying for Rain" (translation)
+
+   - "君の知らない物語" would become "Kimi no Shiranai Monogatari" (romanization) OR "The Story You Don't Know" (translation)
+
+c. Sub-name contains the following relevant tags from the official (or unofficial) metadata.
+
+   - i. Remixes
+
+      - (Camellia remix)
+
+      - (Fvrwvrd remix)
+
+   - ii. Speed/Duration Modifications
+
+      - If it's an official duration change made by the music artist or music label, use Ver. Otherwise use Edit
+
+      - (Short Ver.)
+
+      - (Long Edit)
+
+      - (Sped up Edit)
+
+   - iii. Featured Artists or collaboration
+
+      - May be written with or without parentheses, it is preferred to follow the official metadata
+
+      - feat. Nanahira OR (feat. Nanahira)
+
+      - feat. Hatsune Miku OR (feat. Hatsune Miku)
+
+   - iv. Covers
+
+      - (Nanahira Cover)
+
+   - v. A completed subname with many tags could look like these
+
+      - (Camellia remix) (Short Edit) feat. Nanahira
+
+      - (P*Light Remix)
+
+      - (Nanahira Cover) (Long Edit)
+
+d. Correct Song info (author’s name, mapper(s) name, song name)
+
+e. Difficulty names cannot overlap other difficulty names or extend past the difficulty name box
