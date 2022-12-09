@@ -12,25 +12,21 @@ a. Map must be setup correctly
 
    - iii. Appropriate  JD, NJS for each difficulty.
 
-b. Maps cannot contain obscene content in the map metadata (description, thumbnail) or in the map itself through the use of bombs, walls, or notes.
+b. No Mismaps, mistakes, or other unintentional mapping
 
-   - i. Slurs in __Official__ __Published__ songs is usually allowed only in the song itself.
+c. No external mods or programs required
 
-   - ii. Obscene content includes NSFW artwork, drug abuse, violence, sexual references, ect.
-
-c. No Mismaps, mistakes, or other unintentional mapping
-
-d. No external mods or programs required
-
-e. Notes must be correctly timed to a musical element
+d. Notes must be correctly timed to a musical element
 
    - i. Overmapping is not allowed. There cannot be notes where there is no musical element e.g. an extra note between drum kicks
 
-f. No hot starts, at least 1.33 sec of time before any interactable-objects*
+e. No hot starts, at least 1.33 sec of time before any interactable-objects*
 
-g. No cold ends, at least 0.75 sec of time after the last interactable-objects*
+f. No cold ends, at least 2 sec of time after the last interactable-objects*
 
-h. Minimum map duration is 45sec (from first note to last note)
+   - If your map needs no changes from both strict and subjective criteria, 0.75sec is fine. We still strongly recommend you make the changes in audacity if you plan on updating the map file
+
+g. Minimum map duration is 45sec (from first note to last note)
 
 *all notes, all bombs, or walls in the middle 2 lanes
 
@@ -193,3 +189,9 @@ c. Sub-name contains the following relevant tags from the official (or unofficia
 d. Correct Song info (author’s name, mapper(s) name, song name)
 
 e. Difficulty names cannot overlap other difficulty names or extend past the difficulty name box
+
+f. Maps cannot contain obscene content in the map metadata (description, thumbnail) or in the map itself through the use of bombs, walls, or notes.
+
+   - i. Slurs in __Official__ __Published__ songs is usually allowed only in the song itself.
+
+   - ii. Obscene content includes NSFW artwork, drug abuse, violence, sexual references, ect.
