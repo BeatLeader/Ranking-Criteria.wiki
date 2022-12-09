@@ -6,11 +6,13 @@ The criteria here is subjective. By default the rules here must be followed but 
 
 a. Notes in the editor should align to some fraction of a beat
 
-b. Should have 1.5 sec of time at the beginning of the map before any objects (notes, walls, bombs)
+b. Should have 1.5 sec of time at the beginning of the map before any objects*
+
+*notes, bombs, or walls
 
 # Y3. Notes
 
-a. Sliders block usage should be consistent. i.e. If the first note of a slider is an arrow, make every slider start with an arrow
+a. Sliders block usage should be consistent. i.e. If the first note of a slider is an arrow, make every slider that uses an arrow start with an arrow.
 
 b. All sliders should use the same precision when spacing notes
 
